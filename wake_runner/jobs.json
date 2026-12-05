@@ -1,0 +1,9 @@
+{
+  "_note": "Schedules use SEO_TZ (default America/Los_Angeles). cron fields: min hour dom month dow (0/7=Sun). \"py\": \"venv\" runs the script with $SEO_PY (an interpreter that has the Google client libraries), \"sys\" with the interpreter running wake_runner. Script paths are relative to the repo root; jobs run with the script's folder as cwd. Edit here, then run: wake_runner.py crontab > crontab.txt",
+  "jobs": [
+    {"name": "site_monitor",      "py": "sys",  "script": "site_monitor/site_monitor.py",           "args": [], "cron": "30 6 * * 1", "timeout_s": 3000},
+    {"name": "gsc_weekly_pull",   "py": "venv", "script": "gsc_weekly_pull/gsc_weekly_pull.py",     "args": [], "cron": "0 7 * * 1"},
+    {"name": "gsc_opportunities", "py": "venv", "script": "gsc_opportunities/gsc_opportunities.py", "args": [], "cron": "5 7 * * 1"},
+    {"name": "kw_planner_batch",  "py": "sys",  "script": "kw_planner_batch/kw_planner_batch.py",   "args": ["prepare", "--seeds", "standing_seeds.csv", "--name", "monthly"], "cron": "30 7 1 * *"}
+  ]
+}
