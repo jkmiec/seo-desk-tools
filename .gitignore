@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.secrets/
+*.json.key
+gsc_service_account*.json
+sites.json
+_runs/
+out/
+state/
+batches/
+jobs/
+cache.json
+digests/
+__pycache__/
+*.pyc
+.venv/

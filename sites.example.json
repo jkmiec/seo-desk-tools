@@ -1,0 +1,4 @@
+[
+  {"key": "example", "name": "Example Site", "base": "https://example.com", "gsc": "sc-domain:example.com"},
+  {"key": "example2", "name": "Example Shop", "base": "https://shop.example.org", "gsc": "https://shop.example.org/"}
+]

@@ -1,0 +1,6 @@
+{"jobs":[
+ {"name":"ok","py":"sys","script":"wake_runner/tests/fake/ok.py","cron":"* * * * *"},
+ {"name":"wake","py":"sys","script":"wake_runner/tests/fake/wake.py","cron":"15 6 * * 1"},
+ {"name":"bad","py":"sys","script":"wake_runner/tests/fake/bad.py"},
+ {"name":"noprefix","py":"sys","script":"wake_runner/tests/fake/noprefix.py"}
+]}
